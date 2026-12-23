@@ -1,0 +1,15 @@
+# Terraform working directories and local state
+**/.terraform/**
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+*.tfplan
+crash.log
+crash.*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
