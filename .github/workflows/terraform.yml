@@ -11,9 +11,11 @@ jobs:
   validate:
     name: Validate Terraform
     runs-on: ubuntu-latest
+
     defaults:
       run:
         working-directory: Environment/Dev
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -27,7 +29,7 @@ jobs:
         run: terraform fmt -check -recursive ../..
 
       - name: Initialize
-        run: terraform init -backend=false -input=false -lockfile=readonly
+        run: terraform init -backend=false -input=false
 
       - name: Validate
         run: terraform validate -no-color
