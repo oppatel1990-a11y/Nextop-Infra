@@ -36,4 +36,6 @@ jobs:
       - name: plan
         run: terraform plan
       - name: apply
-        run: terafform apply
+        run: teraform apply
+      - name: Terraform Apply
+        run: terraform apply
