@@ -35,7 +35,5 @@ jobs:
         run: terraform validate -no-color
       - name: plan
         run: terraform plan
-      - name: apply
-        run: teraform apply
-      - name: Terraform Apply
-        run: terraform apply
+      - name: terraform Apply
+        run: terraform apply -auto-approve
