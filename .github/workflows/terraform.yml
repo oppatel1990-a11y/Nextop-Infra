@@ -33,3 +33,7 @@ jobs:
 
       - name: Validate
         run: terraform validate -no-color
+      - name: plan
+        run: terraform plan
+      - name: apply
+        run: terafform apply
