@@ -10,7 +10,7 @@ permissions:
 jobs:
   validate:
     name: Validate Terraform
-    runs-on: ubuntu-latest
+    runs-on: DESKTOP-6EAK9MA
 
     defaults:
       run:
