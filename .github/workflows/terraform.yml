@@ -10,7 +10,7 @@ permissions:
 jobs:
   validate:
     name: Validate Terraform
-    runs-on: DESKTOP-6EAK9MA
+    runs-on: [self-hosted, Windows, X64]
 
     defaults:
       run:
