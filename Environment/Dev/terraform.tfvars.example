@@ -1,0 +1,58 @@
+resource_group = {
+  rg1 = {
+    name     = "rg1"
+    location = "centralindia"
+  }
+}
+virtual_network = {
+  vnet1 = {
+    name                = "vnet1"
+    location            = "centralindia"
+    resource_group_name = "rg1"
+    address_space       = ["10.0.0.0/16"]
+  }
+}
+subnet = {
+  subnet1 = {
+    name                 = "subnet1"
+    resource_group_name  = "rg1"
+    virtual_network_name = "vnet1"
+    address_prefixes     = ["10.0.1.0/24"]
+  }
+}
+network_interface = {
+  nic1 = {
+    name                        = "nic1"
+    location                    = "centralindia"
+    resource_group_name         = "rg1"
+    subnet_name                 = "subnet1"
+    public_ip_name              = "pip1"
+    network_security_group_name = "nsg1"
+  }
+}
+network_security_group = {
+  nsg1 = {
+    name                = "nsg1"
+    location            = "centralindia"
+    resource_group_name = "rg1"
+  }
+}
+public_ip = {
+  pip1 = {
+    name                = "pip1"
+    location            = "centralindia"
+    resource_group_name = "rg1"
+    allocation_method   = "Static"
+  }
+}
+vm = {
+  vm1 = {
+    name                   = "vm1"
+    location               = "centralindia"
+    resource_group_name    = "rg1"
+    network_interface_name = "nic1"
+    vm_size                = "Standard_B1s"
+    admin_username         = "adminuser"
+    admin_password         = "REPLACE_WITH_A_STRONG_PASSWORD"
+  }
+}
